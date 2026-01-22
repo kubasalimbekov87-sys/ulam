@@ -1,0 +1,25 @@
+.wrapper img{
+    width: 1440px;
+    margin: 0 auto;
+}
+.wrapper img{
+    width: 1440px;
+    height: 800px;
+}
+.wrapper {
+    width: 2440px;
+    height: 6180px;
+    background-color: burlywood;
+    margin: 0 auto;
+    text-align: center;
+    color: aqua;
+    font-size: 35px;
+}
+.title{
+    color: brown;
+    font-size: 25px;
+}
+.edu{
+    color: darkslategray;
+    font-size: 30px;
+}
